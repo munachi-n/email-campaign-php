@@ -2,4 +2,4 @@
 
 ## Updates
 
-- Update 7: 2023-09-18
+- Update 8: 2023-09-20
